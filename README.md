@@ -23,6 +23,13 @@ No animal-targeting or tracking-to-actuation interfaces, aiming mechanisms, proj
 - **Protection:** ventilated/protected mounting, weatherproof cable entry, and suitable corrosion-resistant hardware.
 - **Optional fixed-area water feature:** separate control and safety review; no camera-to-water connection.
 
+## Procurement and documentation
+
+- [Complete Canadian supplier shopping list](docs/shopping-list.md) — parts, quantities, CAD prices, availability, links and purchasing stages.
+- [Shopping list CSV](docs/shopping-list.csv) — machine-readable procurement data.
+- [Hardware planning](docs/hardware.md)
+- [Development roadmap](docs/roadmap.md)
+
 ## Development and contributions
 
 Contributions are welcome via issues and pull requests. Keep private location data, credentials, real footage, and personal procurement records out of this public repository. Do not expose the dashboard directly to the internet. Proposals must respect the non-goals above.
